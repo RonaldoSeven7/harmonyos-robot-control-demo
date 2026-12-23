@@ -1,0 +1,258 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <variables>
+    <variable type="" id="wP*0qx(YIU!MNS_JWGAA">A</variable>
+  </variables>
+  <block type="start" id="!JODDDpDPuBO86x3{r0}" deletable="false" x="83" y="119">
+    <statement name="do">
+      <block type="aelos_while" id="e7$oRnf+C[*kV6fWBT`?">
+        <value name="condition">
+          <block type="aelos_compare" id="Z^{vGh#;;Ks.H/=R9Otb">
+            <field name="OP">JNE</field>
+            <value name="input_1">
+              <block type="math_number" id="v*$5.o`*%s!6gJr4jL(5">
+                <field name="NUM">0</field>
+              </block>
+            </value>
+            <value name="input_2">
+              <block type="math_number" id="-v.2IF`7|qYrk/-V5oB`">
+                <field name="NUM">0</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="do">
+          <block type="remote_control" id="W];|yeXFG:TT/GwxARGk">
+            <value name="variable">
+              <block type="variables_get" id="-TK@kYl`4or;oY`CG@1Y">
+                <field name="VAR" id="wP*0qx(YIU!MNS_JWGAA" variabletype="">A</field>
+              </block>
+            </value>
+            <next>
+              <block type="aelos_if" id="6u23:,SLwx~$*[:IgKRp">
+                <value name="condition">
+                  <block type="aelos_compare" id="R_#f8?qM[_VX1yl1*jmJ">
+                    <field name="OP">JNE</field>
+                    <value name="input_1">
+                      <block type="variables_get" id="7fqhNXzSBEo[Bs}-X{~~">
+                        <field name="VAR" id="wP*0qx(YIU!MNS_JWGAA" variabletype="">A</field>
+                      </block>
+                    </value>
+                    <value name="input_2">
+                      <block type="remote_control_button" id="Vk=X;FycMorLFYx0*2:F">
+                        <field name="mode">Compatible</field>
+                        <field name="key">1</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <statement name="do">
+                  <block type="Right_lower_shovel" id="d7OD_r91H/^L,;%}9k|%">
+                    <next>
+                      <block type="Right_flank_hit" id="I.jXW(lv_3`lJhojM]2-">
+                        <next>
+                          <block type="Right_front_hit" id="{qJ2=G;{1_w00)~GBldD">
+                            <next>
+                              <block type="Right_back_hit" id="]y.Ko-x~pA?DD2-vkQ(+">
+                                <next>
+                                  <block type="Right_Kick" id="5bT$z,d7]tY|QQj`t.U0">
+                                    <next>
+                                      <block type="Right_front_kick" id="|ME!@CxxD|YvYHZJVqH1">
+                                        <next>
+                                          <block type="Left_lower_shovel" id="RB82(2V9Y{!S,xO@9F^z">
+                                            <next>
+                                              <block type="Left_flank_hit" id="g}1r/mXoNcfzR5eqh[sH">
+                                                <next>
+                                                  <block type="Left_front_hit" id="Pvh[bwqK{#udYxC))H.h">
+                                                    <next>
+                                                      <block type="Left_back_hit" id="e4jt(P5Td7lKFD(6MdD9">
+                                                        <next>
+                                                          <block type="Left_Kick" id="o^CPwr`Px*e`j3eX!?}I">
+                                                            <next>
+                                                              <block type="Continuous_punches" id=":`u$!AfQJvw2}.~1g5,P">
+                                                                <next>
+                                                                  <block type="Split_goal" id="F4!WG9;v[oR~,YN$3]R!">
+                                                                    <next>
+                                                                      <block type="Right_flank_kick" id="QgyEs@kl9W%srj)[H=F0">
+                                                                        <next>
+                                                                          <block type="Right_foot_shot" id="?7TBo+xktb+$9=y{A0oX">
+                                                                            <next>
+                                                                              <block type="Left_flank_kick" id="[mMzC?;E;U{d10L#mALz">
+                                                                                <next>
+                                                                                  <block type="Left_foot_shot" id="Hn[}HW)tBW(@=3}pFl,!">
+                                                                                    <next>
+                                                                                      <block type="Kick" id="c.~n@;~91d6}yVj7hAVy">
+                                                                                        <next>
+                                                                                          <block type="Right_hand_up" id="-7-CeNiUYQ~Wa}5~f;~`">
+                                                                                            <next>
+                                                                                              <block type="Left_hand_up" id="6AkpT+7Ig*Ic7u=o}MV^">
+                                                                                                <next>
+                                                                                                  <block type="Stretch_arm" id="PSq0d:!T^AD0=Pr8rMsf">
+                                                                                                    <next>
+                                                                                                      <block type="Hands_up" id="#dw5*ebD;9/}kmz*`olK">
+                                                                                                        <next>
+                                                                                                          <block type="Outstretched_hands" id="#+|YbYeP/[PwtiebfQoJ">
+                                                                                                            <next>
+                                                                                                              <block type="Stoop_down" id="sPAqo#YLX_-;ra-rh[mP">
+                                                                                                                <next>
+                                                                                                                  <block type="Hands_move" id=",75Nt)OL]gD)f|qGD6uT">
+                                                                                                                    <next>
+                                                                                                                      <block type="Right_leg_move" id=":m%nr]+37e-cy4~E,FgV">
+                                                                                                                        <next>
+                                                                                                                          <block type="Left_leg_Move" id="qaR/*!P${evL,`I~;r$D">
+                                                                                                                            <next>
+                                                                                                                              <block type="Front_Hug" id="^c28wIc{v]PO:*q6RWle">
+                                                                                                                                <next>
+                                                                                                                                  <block type="Shake_arm" id="b?JnY*6uY^t6NJDHRV~%">
+                                                                                                                                    <next>
+                                                                                                                                      <block type="Hail" id="M}SB7hN,3|Djp`H%Q$ny">
+                                                                                                                                        <next>
+                                                                                                                                          <block type="Oversee" id="_Zu#E@/;V{hM3T`.!ulT">
+                                                                                                                                            <next>
+                                                                                                                                              <block type="Back_Bow" id="Jb1Hwz`b$%VDY*=ZYxNR">
+                                                                                                                                                <next>
+                                                                                                                                                  <block type="Beat_wooden_drum" id="Oq#JmR)S9,Lle~H.xcyE">
+                                                                                                                                                    <next>
+                                                                                                                                                      <block type="Single_leg_stand" id="*mi;8k*RouiQdlt14}I{">
+                                                                                                                                                        <next>
+                                                                                                                                                          <block type="Squat_up" id=";xB*UU=YM@By8^Ua/Ul;">
+                                                                                                                                                            <next>
+                                                                                                                                                              <block type="Spread_wings" id="-Sf,j7VCHt2QOs7gM6Oj">
+                                                                                                                                                                <next>
+                                                                                                                                                                  <block type="Celebrate" id="-./NwD,Ki#%%M[2Y53gn">
+                                                                                                                                                                    <next>
+                                                                                                                                                                      <block type="Back_cheer" id="XK;FWAs8*x7D!8zk6MG2">
+                                                                                                                                                                        <next>
+                                                                                                                                                                          <block type="Right_side_move" id=";]=]KiyaGue6p;-65~gi">
+                                                                                                                                                                            <next>
+                                                                                                                                                                              <block type="Left_side_move" id="3tRDRjpkaFK}2MWyhldN">
+                                                                                                                                                                                <next>
+                                                                                                                                                                                  <block type="Press_left_leg" id="E3fGjkD[wkDav-|Obl3w">
+                                                                                                                                                                                    <next>
+                                                                                                                                                                                      <block type="Press_right_leg" id="M!vqe[~.45UD#rnv:q(T">
+                                                                                                                                                                                        <next>
+                                                                                                                                                                                          <block type="Split_leg" id="*l(J_*WoDFfCnPN-Ibms">
+                                                                                                                                                                                            <next>
+                                                                                                                                                                                              <block type="Hands_swing" id="VlIw5v.$=zP*6BXJO(#!">
+                                                                                                                                                                                                <next>
+                                                                                                                                                                                                  <block type="S_shake_arm" id="2L6gyyr06tn1Cza-JRR(">
+                                                                                                                                                                                                    <next>
+                                                                                                                                                                                                      <block type="Easy&amp;Attention" id="EHJNcfK}{u4#|Lnr#l[M">
+                                                                                                                                                                                                        <next>
+                                                                                                                                                                                                          <block type="Stand_up" id="kgG4[?Pgy{4qQE;CP-sM">
+                                                                                                                                                                                                            <next>
+                                                                                                                                                                                                              <block type="Salute_two" id="E?H8ES?QB@x2pT-50;](">
+                                                                                                                                                                                                                <next>
+                                                                                                                                                                                                                  <block type="Bow" id="hFLhOcnAD=TmYEzj*4kp">
+                                                                                                                                                                                                                    <next>
+                                                                                                                                                                                                                      <block type="Send_flower" id="!Lq]B,|]Pdg_PPQq%.6$">
+                                                                                                                                                                                                                        <next>
+                                                                                                                                                                                                                          <block type="Back_Bow" id="$e%PPt8,7:|([H^^Tlj?"></block>
+                                                                                                                                                                                                                        </next>
+                                                                                                                                                                                                                      </block>
+                                                                                                                                                                                                                    </next>
+                                                                                                                                                                                                                  </block>
+                                                                                                                                                                                                                </next>
+                                                                                                                                                                                                              </block>
+                                                                                                                                                                                                            </next>
+                                                                                                                                                                                                          </block>
+                                                                                                                                                                                                        </next>
+                                                                                                                                                                                                      </block>
+                                                                                                                                                                                                    </next>
+                                                                                                                                                                                                  </block>
+                                                                                                                                                                                                </next>
+                                                                                                                                                                                              </block>
+                                                                                                                                                                                            </next>
+                                                                                                                                                                                          </block>
+                                                                                                                                                                                        </next>
+                                                                                                                                                                                      </block>
+                                                                                                                                                                                    </next>
+                                                                                                                                                                                  </block>
+                                                                                                                                                                                </next>
+                                                                                                                                                                              </block>
+                                                                                                                                                                            </next>
+                                                                                                                                                                          </block>
+                                                                                                                                                                        </next>
+                                                                                                                                                                      </block>
+                                                                                                                                                                    </next>
+                                                                                                                                                                  </block>
+                                                                                                                                                                </next>
+                                                                                                                                                              </block>
+                                                                                                                                                            </next>
+                                                                                                                                                          </block>
+                                                                                                                                                        </next>
+                                                                                                                                                      </block>
+                                                                                                                                                    </next>
+                                                                                                                                                  </block>
+                                                                                                                                                </next>
+                                                                                                                                              </block>
+                                                                                                                                            </next>
+                                                                                                                                          </block>
+                                                                                                                                        </next>
+                                                                                                                                      </block>
+                                                                                                                                    </next>
+                                                                                                                                  </block>
+                                                                                                                                </next>
+                                                                                                                              </block>
+                                                                                                                            </next>
+                                                                                                                          </block>
+                                                                                                                        </next>
+                                                                                                                      </block>
+                                                                                                                    </next>
+                                                                                                                  </block>
+                                                                                                                </next>
+                                                                                                              </block>
+                                                                                                            </next>
+                                                                                                          </block>
+                                                                                                        </next>
+                                                                                                      </block>
+                                                                                                    </next>
+                                                                                                  </block>
+                                                                                                </next>
+                                                                                              </block>
+                                                                                            </next>
+                                                                                          </block>
+                                                                                        </next>
+                                                                                      </block>
+                                                                                    </next>
+                                                                                  </block>
+                                                                                </next>
+                                                                              </block>
+                                                                            </next>
+                                                                          </block>
+                                                                        </next>
+                                                                      </block>
+                                                                    </next>
+                                                                  </block>
+                                                                </next>
+                                                              </block>
+                                                            </next>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </statement>
+  </block>
+</xml>
